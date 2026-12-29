@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a394634-lean
 
 Standalone zero-import Lean `4.37.1` formalization of Pascal row divisibility chains for [OEIS A394634](https://oeis.org/A394634) ([google-deepmind/formal-conjectures#12840](https://github.com/google-deepmind/formal-conjectures/pull/12840)).
